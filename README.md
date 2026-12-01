@@ -6,7 +6,8 @@ An interactive 3D model of a sad leopard gecko, with step-by-step notes on how i
 
 ## What's here
 
-- `index.html`: the viewer and process write-up (three.js, vendored in `vendor/`)
+- `index.html`: the Sam page, the front tab (`sam.html` redirects to it)
+- `gecko.html`: the sad gecko viewer and process write-up (three.js, vendored in `vendor/`)
 - `models/`: Draco-compressed glTF stages (`base`, `grab`, `crease`, `final`) and the blockout primitives (`prims.json`)
 - `renders/`: Cycles stills
 - `sad_gecko.blend`: the full Blender 5.3 scene (lights, cameras, materials)
@@ -28,7 +29,7 @@ python3 render.py -- Hero hero.png 1.0 96 && python3 comp.py hero.png hero_final
 
 The scripts write to `/home/claude/gecko/`; change the paths at the top of each file for your machine.
 
-## Sam, take 2 (`sam.html#take2`)
+## Sam, take 2 (`index.html#take2`)
 
 A second bust of Sam built from one 12-second phone clip instead of nine photos. Scripts in `process/sam2/`, run in order:
 
@@ -44,11 +45,11 @@ A second bust of Sam built from one 12-second phone clip instead of nine photos.
 
 The clip itself is not in the repo.
 
-## Sam, take 3 (`sam.html#take3`)
+## Sam, take 3 (`index.html#take3`)
 
 Built from a 47-second clip turning a full circle in a chair. Scripts in `process/sam3/`: `track.py` → `shape.py` → `poses.py` (PnP, outlier flags) → `depthcheck.py` → `hull3.py` (visual hull from 745 posed frames) → `face_mesh.py` → `rmap.py` → `rmap_hull3.py` (radial carve map; fitted skull behind the ears) → `build3.py` → `finish.py` → `anim.py` (take-2 motion) → `paint.py` → `export_glb.py`, `bl_timelapse3.py`, `timeline3.py`. `silpose.py` and `odom.py` are the two attempts at posing the back-of-head frames; neither was used.
 
-## Sam, take 4 (`sam.html#take4`)
+## Sam, take 4 (`index.html#take4`)
 
 Same 47-second clip as take 3, new method. Scripts in `process/sam4/` (they reuse take 3's tracking, masks and face map):
 

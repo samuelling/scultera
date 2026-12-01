@@ -15,7 +15,8 @@ a{color:var(--accent)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 32px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(232,228,222,.92);backdrop-filter:blur(8px);z-index:10}
 .top .name{font:600 24px/1 Fraunces,serif}
 .tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
-.tabs a{font:500 13px/1 "Instrument Sans";padding:8px 16px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.tabs a{font:500 13px/1 "Instrument Sans";padding:8px 16px;border-radius:999px;text-decoration:none;color:var(--ink);white-space:nowrap}
+@media (max-width:480px){.tabs a{padding:8px 11px}}
 .tabs a.on{background:var(--dark);color:#f4f1ec}
 .wrap{max-width:1280px;margin:0 auto;padding:0 32px}
 .hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:36px;align-items:center;padding:44px 0 10px}
@@ -73,7 +74,7 @@ footer{margin:60px 0 50px;font-size:13px;color:var(--muted)}
 <body>
 <div class="top">
  <div class="name">Scultera</div>
- <nav class="tabs" aria-label="Sculptures"><a href="./">Sad gecko</a><a href="sam.html">Sam</a><a class="on" href="candles.html" aria-current="page">Candles</a></nav>
+ <nav class="tabs" aria-label="Sculptures"><a href="./">Sam</a><a href="gecko.html">Sad gecko</a><a class="on" href="candles.html" aria-current="page">Candles</a></nav>
 </div>
 <div class="wrap">
  <section class="hero">
@@ -155,7 +156,7 @@ footer{margin:60px 0 50px;font-size:13px;color:var(--muted)}
    <a href="https://github.com/samuelling/scultera/tree/main/process/candles">sculpt scripts<small>sculpt · scene · timeline</small></a>
   </div>
  </section>
- <footer>Drawing by Emmy. Sculpted with Blender 5.3 (bpy), NumPy, SciPy, scikit-image, glTF-Transform and three.js · <a href="./">the sad gecko</a> · <a href="sam.html">Sam</a> · <a href="https://linglab.org">linglab.org</a></footer>
+ <footer>Drawing by Emmy. Sculpted with Blender 5.3 (bpy), NumPy, SciPy, scikit-image, glTF-Transform and three.js · <a href="./">Sam</a> · <a href="gecko.html">the sad gecko</a> · <a href="https://linglab.org">linglab.org</a></footer>
 </div>
 
 <script type="module">
